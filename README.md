@@ -1,66 +1,76 @@
 # Material UI Query Builder
 
-A React Query Builder component converted from Tailwind CSS to Material UI.
+A powerful and customizable React query builder component built with Material UI. This component allows users to create complex queries with a user-friendly interface.
 
-## Conversion Status
+## Table of Contents
 
-✅ **Completed:**
-- Project structure created
-- All constants extracted (config, schema, fields, operators)
-- All utility functions migrated (SQL generation, date helpers, hierarchy helpers)
-- All hooks created (useDebounce)
-- Input components converted to Material UI (IsNullValueInput, DateRangeInput, DateTimePicker, DateTimeRangeInput)
-- Dropdown components converted to Material UI (SearchableDropdown, MultiSelectDropdown, HierarchicalDropdown)
+- [Features](#features)
+- [Getting Started](#getting-started)
+  - [Prerequisites](#prerequisites)
+  - [Installation](#installation)
+- [Usage](#usage)
+- [Available Scripts](#available-scripts)
+- [Project Structure](#project-structure)
+- [Testing](#testing)
+- [Performance](#performance)
+- [Technologies](#technologies)
 
-⏳ **In Progress:**
-- Complete main QueryBuilder component integration
-- Condition row component
-- Final polish and testing
+## Features
+
+- **Intuitive UI**: A user-friendly interface for building complex queries.
+- **Customizable**: Easily extendable with custom components and operators.
+- **Material UI**: Built with Material UI for a modern and responsive design.
+- **SQL Generation**: Automatically generates SQL queries from the builder.
+- **Performance**: Optimized for performance with large datasets.
 
 ## Getting Started
 
+### Prerequisites
+
+- Node.js (v14 or later)
+- npm (v6 or later)
+
 ### Installation
 
-```bash
-npm install
+1. Clone the repository.
+2. Navigate to the project directory:
+   ```bash
+   cd material-ui-query-builder
+   ```
+3. Install the dependencies:
+   ```bash
+   npm install
+   ```
+
+## Usage
+
+To use the `QueryBuilder` component, import it into your React application and provide it with a schema.
+
+```jsx
+import React from 'react';
+import QueryBuilder from './src/components/QueryBuilder';
+import { mockSchema } from './src/lib/constants/schema';
+
+const App = () => {
+  return (
+    <div>
+      <h1>My Query Builder</h1>
+      <QueryBuilder schema={mockSchema} />
+    </div>
+  );
+};
+
+export default App;
 ```
 
-### Run Development Server
+## Available Scripts
 
-```bash
-npm start
-```
-
-The app will be available at `http://localhost:3000`
-
-## Performance Testing
-
-### Run Performance Benchmarks
-
-```bash
-# Standard benchmarks
-npm run test:benchmark
-
-# Extended benchmarks (includes additional scenarios)
-npm run test:benchmark:extended
-
-# View latest performance report
-npm run test:benchmark:report
-```
-
-### Benchmark Results
-
-Performance benchmarks are automatically tracked and reports are generated in the `benchmark-results/` directory:
-- **HTML Reports**: Visual performance reports with trends
-- **JSON Reports**: Machine-readable performance data
-- **History**: Tracks performance over time (last 100 runs)
-
-**Current Performance:**
-- SQL Generation: 0.01-0.24ms ⚡
-- Large Dataset Operations: 0.17-0.94ms ⚡
-- User Workflows: 0.34-0.74ms ⚡
-
-All benchmarks are passing with excellent performance metrics. See `PERFORMANCE_BENCHMARKS.md` and `BENCHMARK_FEATURES.md` for detailed documentation.
+- `npm start`: Runs the app in development mode.
+- `npm run build`: Builds the app for production.
+- `npm test`: Runs the test suite.
+- `npm run test:watch`: Runs the tests in watch mode.
+- `npm run test:coverage`: Generates a test coverage report.
+- `npm run test:benchmark`: Runs the performance benchmarks.
 
 ## Project Structure
 
@@ -79,48 +89,27 @@ src/
 └── theme.js            # Material UI theme configuration
 ```
 
-## What Was Converted
+## Testing
 
-### Constants
-- Configuration constants (parenColors, MAX_CONDITIONS)
-- Schema definitions (mockHierarchicalSchema, mockSchema)
-- Field mappings (mockSchemaTypes, fieldSpecificOptions)
-- Operator mappings (operatorMap, operatorSqlMap)
+To run the tests, use the following command:
 
-### Utilities
-- SQL generation logic
-- SQL parsing logic
-- Date range calculations
-- Time conversion utilities
-- Hierarchy flattening functions
-
-### Components
-- **Inputs**: All value input components now use Material UI ToggleButtonGroup, TextField, Select, etc.
-- **Dropdowns**: Converted to Material UI Autocomplete components
-- **Main QueryBuilder**: Ready for Material UI integration
-
-## Material UI Conversion Details
-
-### Before (Tailwind)
-```jsx
-<div className="bg-blue-100 text-blue-600 px-4 py-2 rounded-lg">
-  <button className="px-2 py-1">Click</button>
-</div>
+```bash
+npm test
 ```
 
-### After (Material UI)
-```jsx
-<Box sx={{ bgcolor: 'primary.light', color: 'primary.main', p: 2, borderRadius: 1 }}>
-  <Button sx={{ px: 2, py: 1 }}>Click</Button>
-</Box>
+## Performance
+
+The project includes a suite of performance benchmarks to ensure the application is running smoothly.
+
+- **SQL Generation**: 0.01-0.24ms
+- **Large Dataset Operations**: 0.17-0.94ms
+- **User Workflows**: 0.34-0.74ms
+
+To run the benchmarks, use the following command:
+
+```bash
+npm run test:benchmark
 ```
-
-## Next Steps
-
-1. Complete the main QueryBuilder component by integrating all MUI components
-2. Add the condition row component with Material UI Table components
-3. Test all functionality
-4. Final polish on styling and responsive behavior
 
 ## Technologies
 
@@ -128,3 +117,4 @@ src/
 - Material UI 5.15
 - Emotion (CSS-in-JS)
 - Webpack & Babel
+- Jest & React Testing Library
