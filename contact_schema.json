@@ -1,0 +1,2455 @@
+{
+  "objectType": "3",
+  "tabs": [
+    {
+      "tab": "forFilter",
+      "groups": [
+        {
+          "group": "Notes",
+          "properties": [
+            {
+              "name": "Notes",
+              "id": 80,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            }
+          ]
+        },
+        {
+          "group": "Patterns",
+          "properties": [
+            {
+              "name": "City",
+              "id": 94,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Country",
+              "id": 44,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Credit Card",
+              "id": 35,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Credit Card type",
+              "id": 81,
+              "type": 10,
+              "constraintID": 109,
+              "operators": [
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "is null",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Currency",
+              "id": 41,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Currency type",
+              "id": 114,
+              "type": 10,
+              "constraintID": 108,
+              "operators": [
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "is null",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Domain",
+              "id": 40,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "E-mail address",
+              "id": 38,
+              "type": 5,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "<> (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Fax Number",
+              "id": 37,
+              "type": 6,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "<> (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Phone number",
+              "id": 36,
+              "type": 6,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "<> (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "State",
+              "id": 93,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "URL",
+              "id": 39,
+              "type": 7,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "<> (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Zip code",
+              "id": 95,
+              "type": 6,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "<> (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            }
+          ]
+        },
+        {
+          "group": "Properties",
+          "properties": [
+            {
+              "name": "Actual value",
+              "id": 677,
+              "type": 8,
+              "constraintID": 100,
+              "operators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null",
+                "> (in any row)",
+                ">= (in any row)",
+                "< (in any row)",
+                "<= (in any row)",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Address-City",
+              "id": 64,
+              "type": 6,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "<> (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Address-Country",
+              "id": 66,
+              "type": 6,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "<> (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Address-Fax",
+              "id": 75,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Address-Mobile",
+              "id": 76,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Address-Phone1",
+              "id": 73,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Address-Phone2",
+              "id": 74,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Address-State",
+              "id": 65,
+              "type": 6,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "<> (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Address-Street",
+              "id": 63,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Address-Website",
+              "id": 67,
+              "type": 7,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "<> (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Address-ZIP",
+              "id": 77,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Base cost",
+              "id": 674,
+              "type": 8,
+              "constraintID": -1,
+              "operators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null",
+                "> (in any row)",
+                ">= (in any row)",
+                "< (in any row)",
+                "<= (in any row)",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Block Contact e-mails",
+              "id": 69,
+              "type": 10,
+              "constraintID": 6,
+              "operators": [
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "is null",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Block incoming SMS",
+              "id": 4400009,
+              "type": 10,
+              "constraintID": 10136,
+              "operators": [
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "is null",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "City/State/Country",
+              "id": 33,
+              "type": 6,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "<> (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Company Info-Company",
+              "id": 62,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Company Info-Department",
+              "id": 71,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Company Info-Title",
+              "id": 72,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Contact Category",
+              "id": 603,
+              "type": 14,
+              "constraintID": 101,
+              "operators": [
+                "=",
+                "<>"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "= (in any row)",
+                "<> (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Contact ID",
+              "id": 15,
+              "type": 0,
+              "constraintID": -1,
+              "operators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null",
+                "> (in any row)",
+                ">= (in any row)",
+                "< (in any row)",
+                "<= (in any row)",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Contact priority",
+              "id": 30,
+              "type": 10,
+              "constraintID": 5,
+              "operators": [
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "is null",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Contact ROI",
+              "id": 745,
+              "type": 8,
+              "constraintID": 100,
+              "operators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null",
+                "> (in any row)",
+                ">= (in any row)",
+                "< (in any row)",
+                "<= (in any row)",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Created",
+              "id": 126,
+              "type": 2,
+              "constraintID": -1,
+              "operators": [
+                "in",
+                "on",
+                "on or before",
+                "on or after",
+                "is null",
+                "not in"
+              ],
+              "rowLevelOperators": [
+                "in",
+                "on",
+                "on or before",
+                "on or after",
+                "is null",
+                "not in",
+                "in (in any row) ",
+                "on (in any row)",
+                "on or before (in any row)",
+                "on or after (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Date of birth",
+              "id": 698,
+              "type": 2,
+              "constraintID": -1,
+              "operators": [
+                "in",
+                "on",
+                "on or before",
+                "on or after",
+                "is null",
+                "not in"
+              ],
+              "rowLevelOperators": [
+                "in",
+                "on",
+                "on or before",
+                "on or after",
+                "is null",
+                "not in",
+                "in (in any row) ",
+                "on (in any row)",
+                "on or before (in any row)",
+                "on or after (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Default e-mail character set",
+              "id": 3001402,
+              "type": 3,
+              "constraintID": 2000008,
+              "operators": [
+                "=",
+                "<>"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "= (in any row)",
+                "<> (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Double Opt-In(SMS)",
+              "id": 4845628,
+              "type": 10,
+              "constraintID": 5130413,
+              "operators": [
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "is null",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "E-mail",
+              "id": 57,
+              "type": 5,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "<> (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "External datasource",
+              "id": 740,
+              "type": 3,
+              "constraintID": 101,
+              "operators": [
+                "=",
+                "<>"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "= (in any row)",
+                "<> (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Full Name-Address1",
+              "id": 22107,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Full Name-Address2",
+              "id": 22108,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Full Name-Contact Type",
+              "id": 21870,
+              "type": 10,
+              "constraintID": 10223,
+              "operators": [
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "is null",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Full Name-First name",
+              "id": 59,
+              "type": 6,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "<> (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Full Name-Gender",
+              "id": 22113,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Full Name-Last name",
+              "id": 61,
+              "type": 6,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "<> (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Full Name-Middle name",
+              "id": 60,
+              "type": 6,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "<> (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Full Name-Salutations",
+              "id": 697,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "GPA",
+              "id": 22045,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Language",
+              "id": 2000461,
+              "type": 3,
+              "constraintID": 101,
+              "operators": [
+                "=",
+                "<>"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "= (in any row)",
+                "<> (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Last Mailer sent on",
+              "id": 751,
+              "type": 2,
+              "constraintID": -1,
+              "operators": [
+                "in",
+                "on",
+                "on or before",
+                "on or after",
+                "is null",
+                "not in"
+              ],
+              "rowLevelOperators": [
+                "in",
+                "on",
+                "on or before",
+                "on or after",
+                "is null",
+                "not in",
+                "in (in any row) ",
+                "on (in any row)",
+                "on or before (in any row)",
+                "on or after (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Last used in Campaign",
+              "id": 707,
+              "type": 2,
+              "constraintID": -1,
+              "operators": [
+                "in",
+                "on",
+                "on or before",
+                "on or after",
+                "is null",
+                "not in"
+              ],
+              "rowLevelOperators": [
+                "in",
+                "on",
+                "on or before",
+                "on or after",
+                "is null",
+                "not in",
+                "in (in any row) ",
+                "on (in any row)",
+                "on or before (in any row)",
+                "on or after (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Message type",
+              "id": 597,
+              "type": 10,
+              "constraintID": 104,
+              "operators": [
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "is null",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Messenger Details-Messenger User - ID",
+              "id": 4845634,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Name",
+              "id": 56,
+              "type": 6,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "<> (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "No. of Interactions",
+              "id": 13,
+              "type": 0,
+              "constraintID": 13,
+              "operators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null",
+                "> (in any row)",
+                ">= (in any row)",
+                "< (in any row)",
+                "<= (in any row)",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Phone",
+              "id": 79,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Portal custom ID",
+              "id": 4100001,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Preference for Phone Campaigns-Can be called for Campaigns",
+              "id": 4000119,
+              "type": 10,
+              "constraintID": 3000011,
+              "operators": [
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "is null",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Preference for Phone Campaigns-Do not call for any Campaign until",
+              "id": 4000120,
+              "type": 2,
+              "constraintID": -1,
+              "operators": [
+                "in",
+                "on",
+                "on or before",
+                "on or after",
+                "is null",
+                "not in"
+              ],
+              "rowLevelOperators": [
+                "in",
+                "on",
+                "on or before",
+                "on or after",
+                "is null",
+                "not in",
+                "in (in any row) ",
+                "on (in any row)",
+                "on or before (in any row)",
+                "on or after (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Previous Experience",
+              "id": 22046,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Relationship Manager",
+              "id": 4403300,
+              "type": 3,
+              "constraintID": 107,
+              "operators": [
+                "=",
+                "<>"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "= (in any row)",
+                "<> (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Send Mailers",
+              "id": 70,
+              "type": 10,
+              "constraintID": 8,
+              "operators": [
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "is null",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Send SMS",
+              "id": 4300006,
+              "type": 10,
+              "constraintID": 3000022,
+              "operators": [
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "is null",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Source",
+              "id": 519,
+              "type": 3,
+              "constraintID": 101,
+              "operators": [
+                "=",
+                "<>"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "= (in any row)",
+                "<> (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Time zone",
+              "id": 705,
+              "type": 10,
+              "constraintID": 123,
+              "operators": [
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "is null",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Total cost",
+              "id": 675,
+              "type": 8,
+              "constraintID": 100,
+              "operators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null",
+                "> (in any row)",
+                ">= (in any row)",
+                "< (in any row)",
+                "<= (in any row)",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Viber Details-Viber User - ID",
+              "id": 4845633,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Whatsapp Details-Whatsapp User - ID",
+              "id": 4845636,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            }
+          ]
+        },
+        {
+          "group": "Team",
+          "properties": [
+            {
+              "name": "Date of last Interaction",
+              "id": 31,
+              "type": 2,
+              "constraintID": -1,
+              "operators": [
+                "in",
+                "on",
+                "on or before",
+                "on or after",
+                "is null",
+                "not in"
+              ],
+              "rowLevelOperators": [
+                "in",
+                "on",
+                "on or before",
+                "on or after",
+                "is null",
+                "not in",
+                "in (in any row) ",
+                "on (in any row)",
+                "on or before (in any row)",
+                "on or after (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "No. of Interactions",
+              "id": 649,
+              "type": 0,
+              "constraintID": -1,
+              "operators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null",
+                "> (in any row)",
+                ">= (in any row)",
+                "< (in any row)",
+                "<= (in any row)",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Owner",
+              "id": 17,
+              "type": 3,
+              "constraintID": 107,
+              "operators": [
+                "=",
+                "<>"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "= (in any row)",
+                "<> (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Team",
+              "id": 121,
+              "type": 13,
+              "constraintID": 101,
+              "operators": [
+                "=",
+                "<>",
+                "include subteams"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "include subteams",
+                "= (in any row)",
+                "<> (in any row)",
+                "include subteams (in any row)"
+              ],
+              "enumValues": null
+            }
+          ]
+        },
+        {
+          "group": "Visit",
+          "properties": [
+            {
+              "name": "Banner ad",
+              "id": 320,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Banner ad clicked",
+              "id": 321,
+              "type": 10,
+              "constraintID": 28,
+              "operators": [
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "is null",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Browser",
+              "id": 316,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Demo",
+              "id": 318,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Demo clicked",
+              "id": 319,
+              "type": 10,
+              "constraintID": 27,
+              "operators": [
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "is null",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Downloaded files",
+              "id": 322,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Duration",
+              "id": 313,
+              "type": 0,
+              "constraintID": -1,
+              "operators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null",
+                "> (in any row)",
+                ">= (in any row)",
+                "< (in any row)",
+                "<= (in any row)",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Form submitted",
+              "id": 317,
+              "type": 10,
+              "constraintID": 26,
+              "operators": [
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "=",
+                "<>",
+                "is null",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Referrer",
+              "id": 315,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Shopping cart value",
+              "id": 314,
+              "type": 0,
+              "constraintID": -1,
+              "operators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                ">",
+                ">=",
+                "<",
+                "<=",
+                "=",
+                "<>",
+                "is null",
+                "> (in any row)",
+                ">= (in any row)",
+                "< (in any row)",
+                "<= (in any row)",
+                "= (in any row)",
+                "<> (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "Survey",
+              "id": 323,
+              "type": 1,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "URL",
+              "id": 310,
+              "type": 7,
+              "constraintID": -1,
+              "operators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null"
+              ],
+              "rowLevelOperators": [
+                "contains",
+                "=",
+                "starts with",
+                "<>",
+                "does not contain",
+                "ends with",
+                "is null",
+                "contains (in any row)",
+                "= (in any row)",
+                "starts with (in any row)",
+                "<> (in any row)",
+                "does not contain (in any row)",
+                "ends with(in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "URL in-time",
+              "id": 311,
+              "type": 2,
+              "constraintID": -1,
+              "operators": [
+                "in",
+                "on",
+                "on or before",
+                "on or after",
+                "is null",
+                "not in"
+              ],
+              "rowLevelOperators": [
+                "in",
+                "on",
+                "on or before",
+                "on or after",
+                "is null",
+                "not in",
+                "in (in any row) ",
+                "on (in any row)",
+                "on or before (in any row)",
+                "on or after (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            },
+            {
+              "name": "URL out-time",
+              "id": 312,
+              "type": 2,
+              "constraintID": -1,
+              "operators": [
+                "in",
+                "on",
+                "on or before",
+                "on or after",
+                "is null",
+                "not in"
+              ],
+              "rowLevelOperators": [
+                "in",
+                "on",
+                "on or before",
+                "on or after",
+                "is null",
+                "not in",
+                "in (in any row) ",
+                "on (in any row)",
+                "on or before (in any row)",
+                "on or after (in any row)",
+                "is null (in any row)"
+              ],
+              "enumValues": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

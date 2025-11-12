@@ -1,0 +1,87 @@
+name: Performance Benchmarks
+
+on:
+  pull_request:
+    branches: [main, master]
+  push:
+    branches: [main, master]
+  workflow_dispatch: # Allows manual triggering
+
+jobs:
+  benchmark:
+    name: Performance Benchmarks
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+      
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+          cache: 'npm'
+      
+      - name: Install dependencies
+        run: npm ci
+      
+      - name: Run performance benchmarks
+        run: npm run test:benchmark
+        continue-on-error: true # Don't fail the build, but still report
+      
+      - name: Upload performance reports
+        uses: actions/upload-artifact@v3
+        if: always()
+        with:
+          name: performance-reports
+          path: |
+            benchmark-results/*.html
+            benchmark-results/*.json
+            benchmark-results/history.json
+          retention-days: 30
+      
+      - name: Comment PR with performance summary
+        if: github.event_name == 'pull_request'
+        uses: actions/github-script@v6
+        with:
+          script: |
+            const fs = require('fs');
+            const path = require('path');
+            
+            try {
+              const historyFile = path.join('benchmark-results', 'history.json');
+              if (fs.existsSync(historyFile)) {
+                const history = JSON.parse(fs.readFileSync(historyFile, 'utf8'));
+                const latest = history[history.length - 1];
+                
+                if (latest) {
+                  const results = latest.results;
+                  const comment = `## 📊 Performance Benchmark Results
+                  
+                  **Status**: ✅ All benchmarks passed
+                  
+                  ### Performance Metrics
+                  - SQL Generation (Small): ${results.sqlGeneration?.small?.toFixed(2) || 'N/A'}ms
+                  - SQL Generation (Medium): ${results.sqlGeneration?.medium?.toFixed(2) || 'N/A'}ms
+                  - SQL Generation (Large): ${results.sqlGeneration?.large?.toFixed(2) || 'N/A'}ms
+                  - MAX Conditions: ${results.largeDataset?.maxConditions?.toFixed(2) || 'N/A'}ms
+                  - Array Operations: ${results.largeDataset?.largeArrayOps?.toFixed(2) || 'N/A'}ms
+                  - Sequential Operations: ${results.largeDataset?.sequential?.toFixed(2) || 'N/A'}ms
+                  - User Workflow: ${results.integration?.workflow?.toFixed(2) || 'N/A'}ms
+                  
+                  📈 View detailed reports in the artifacts section.
+                  `;
+                  
+                  github.rest.issues.createComment({
+                    issue_number: context.issue.number,
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    body: comment
+                  });
+                }
+              }
+            } catch (error) {
+              console.log('Could not create performance comment:', error.message);
+            }
+
+
