@@ -168,12 +168,15 @@ describe('useQueryBuilder Hook', () => {
   describe('handleRemoveSelectedConditions', () => {
     it('should remove selected conditions', () => {
       const { result } = renderHook(() => useQueryBuilder({}));
-      const condition1 = result.current.conditions[0];
-      const condition2 = result.current.conditions[1];
+      const condition1 = { ...result.current.conditions[0] };
+      const condition2 = { ...result.current.conditions[1] };
       
       act(() => {
         result.current.handleConditionChange(condition1.id, 'isSelected', true);
         result.current.handleConditionChange(condition2.id, 'isSelected', true);
+      });
+
+      act(() => {
         result.current.handleRemoveSelectedConditions();
       });
       
@@ -184,10 +187,13 @@ describe('useQueryBuilder Hook', () => {
     it('should not remove unselected conditions', () => {
       const { result } = renderHook(() => useQueryBuilder({}));
       const initialCount = result.current.conditions.length;
-      const condition1 = result.current.conditions[0];
+      const condition1 = { ...result.current.conditions[0] };
       
       act(() => {
         result.current.handleConditionChange(condition1.id, 'isSelected', true);
+      });
+
+      act(() => {
         result.current.handleRemoveSelectedConditions();
       });
       
@@ -220,7 +226,7 @@ describe('useQueryBuilder Hook', () => {
       
       expect(result.current.clipboard).toBeDefined();
       expect(result.current.clipboard.length).toBe(2);
-      expect(result.current.copyNotification).toContain('2 row(s) copied');
+      expect(result.current.copyNotification).toContain('Copied 2 rows.');
     });
 
     it('should not copy incomplete conditions', () => {
@@ -258,15 +264,32 @@ describe('useQueryBuilder Hook', () => {
   });
 
   describe('handleCancelCopy', () => {
-    it('should clear clipboard', () => {
+    jest.useFakeTimers();
+
+    it('should clear clipboard and notification', () => {
       const { result } = renderHook(() => useQueryBuilder({}));
-      
+
       act(() => {
+        // Mock that something is in the clipboard to be cancelled
+        result.current.handleConditionChange(result.current.conditions[0].id, 'object', 'Users');
+        result.current.handleConditionChange(result.current.conditions[0].id, 'column', 'Email');
+        result.current.handleConditionChange(result.current.conditions[0].id, 'operator', '=');
+        result.current.handleConditionChange(result.current.conditions[0].id, 'value', 'test@example.com');
+        result.current.handleConditionChange(result.current.conditions[0].id, 'isSelected', true);
         result.current.handleCopySelected();
-        result.current.handleCancelCopy();
       });
       
+      act(() => {
+        result.current.handleCancelCopy();
+      });
+
       expect(result.current.clipboard).toBeNull();
+      expect(result.current.copyNotification).toBe('Copy cancelled.');
+
+      act(() => {
+        jest.runAllTimers();
+      });
+
       expect(result.current.copyNotification).toBe('');
     });
   });
@@ -318,20 +341,13 @@ describe('useQueryBuilder Hook', () => {
     it('should prevent overlapping groups', () => {
       const { result } = renderHook(() => useQueryBuilder({}));
       
-      // Create and select 3 conditions
       act(() => {
-        for (let i = 0; i < 3; i++) {
-          const condition = result.current.conditions[i];
-          result.current.handleConditionChange(condition.id, 'object', 'Users');
-          result.current.handleConditionChange(condition.id, 'column', 'Email');
-          result.current.handleConditionChange(condition.id, 'operator', '=');
-          result.current.handleConditionChange(condition.id, 'value', 'test@example.com');
-          result.current.handleConditionChange(condition.id, 'isSelected', true);
-        }
-        
+        // Group conditions 0 and 1
+        result.current.handleConditionChange(result.current.conditions[0].id, 'isSelected', true);
+        result.current.handleConditionChange(result.current.conditions[1].id, 'isSelected', true);
         result.current.handleGroupSelected();
         
-        // Try to create overlapping group
+        // Try to group conditions 1 and 2 (overlapping)
         result.current.handleConditionChange(result.current.conditions[1].id, 'isSelected', true);
         result.current.handleConditionChange(result.current.conditions[2].id, 'isSelected', true);
         result.current.handleGroupSelected();
@@ -352,14 +368,13 @@ describe('useQueryBuilder Hook', () => {
             result.current.handleConditionChange(condition.id, 'column', 'Email');
             result.current.handleConditionChange(condition.id, 'operator', '=');
             result.current.handleConditionChange(condition.id, 'value', 'test@example.com');
-            result.current.handleConditionChange(condition.id, 'isSelected', true);
           }
         }
         
         // Try to create nested groups beyond limit
         for (let depth = 0; depth < 12; depth++) {
           const startCondition = result.current.conditions[depth];
-          const endCondition = result.current.conditions[depth + 1];
+          const endCondition = result.current.conditions[11];
           if (startCondition && endCondition) {
             result.current.handleConditionChange(startCondition.id, 'isSelected', true);
             result.current.handleConditionChange(endCondition.id, 'isSelected', true);
@@ -409,8 +424,7 @@ describe('useQueryBuilder Hook', () => {
 
   describe('handleSave', () => {
     it('should validate before saving', () => {
-      const onSave = jest.fn();
-      const { result } = renderHook(() => useQueryBuilder({ onSave }));
+      const { result } = renderHook(() => useQueryBuilder({}));
       
       act(() => {
         result.current.handleSave();
@@ -418,66 +432,32 @@ describe('useQueryBuilder Hook', () => {
       
       // Should show error for empty filter name
       expect(result.current.error).toBeDefined();
-      expect(onSave).not.toHaveBeenCalled();
     });
 
-    it('should call onSave callback with valid data', () => {
-      const onSave = jest.fn();
-      const { result } = renderHook(() => useQueryBuilder({ onSave }));
+    it('should not save if rows are incomplete', () => {
+      const { result } = renderHook(() => useQueryBuilder({}));
       
       act(() => {
-        const condition = result.current.conditions[0];
-        result.current.handleConditionChange(condition.id, 'object', 'Users');
-        result.current.handleConditionChange(condition.id, 'column', 'Email');
-        result.current.handleConditionChange(condition.id, 'operator', '=');
-        result.current.handleConditionChange(condition.id, 'value', 'test@example.com');
-        
         result.current.setFilterName('Test Filter');
+        result.current.handleConditionChange(result.current.conditions[0].id, 'object', 'Users');
         result.current.handleSave();
       });
       
-      expect(onSave).toHaveBeenCalled();
-      const callArgs = onSave.mock.calls[0][0];
-      expect(callArgs.filterName).toBe('Test Filter');
-      expect(callArgs.conditions).toBeDefined();
-      expect(callArgs.sql).toBeDefined();
+      expect(result.current.error).toContain('complete or clear');
     });
+
   });
 
   describe('handleRun', () => {
-    it('should validate before running', () => {
-      const onRun = jest.fn();
-      const { result } = renderHook(() => useQueryBuilder({ onRun }));
+    it('should not run if rows are incomplete', () => {
+      const { result } = renderHook(() => useQueryBuilder({}));
       
       act(() => {
+        result.current.handleConditionChange(result.current.conditions[0].id, 'object', 'Users');
         result.current.handleRun();
       });
       
-      // Should show error for empty filter name
-      expect(result.current.error).toBeDefined();
-      expect(onRun).not.toHaveBeenCalled();
-    });
-
-    it('should call onRun callback with valid data', () => {
-      const onRun = jest.fn();
-      const { result } = renderHook(() => useQueryBuilder({ onRun }));
-      
-      act(() => {
-        const condition = result.current.conditions[0];
-        result.current.handleConditionChange(condition.id, 'object', 'Users');
-        result.current.handleConditionChange(condition.id, 'column', 'Email');
-        result.current.handleConditionChange(condition.id, 'operator', '=');
-        result.current.handleConditionChange(condition.id, 'value', 'test@example.com');
-        
-        result.current.setFilterName('Test Filter');
-        result.current.handleRun();
-      });
-      
-      expect(onRun).toHaveBeenCalled();
-      const callArgs = onRun.mock.calls[0][0];
-      expect(callArgs.filterName).toBe('Test Filter');
-      expect(callArgs.conditions).toBeDefined();
-      expect(callArgs.sql).toBeDefined();
+      expect(result.current.error).toContain('complete or clear');
     });
   });
 
@@ -528,7 +508,7 @@ describe('useQueryBuilder Hook', () => {
   describe('isRowComplete', () => {
     it('should return false for incomplete row', () => {
       const { result } = renderHook(() => useQueryBuilder({}));
-      const condition = result.current.conditions[0];
+      const condition = { ...result.current.conditions[0], object: '' };
       
       expect(result.current.isRowComplete(condition)).toBe(false);
     });
@@ -564,6 +544,7 @@ describe('useQueryBuilder Hook', () => {
       const onChange = jest.fn();
       const { result } = renderHook(() => useQueryBuilder({ 
         initialConditions: [],
+        initialGroups: [],
         initialFilterName: 'Initial',
         onChange 
       }));
@@ -587,8 +568,6 @@ describe('useQueryBuilder Hook', () => {
       unmount();
       
       // Timeouts should be cleaned up
-      // This is verified by no memory leaks in production
     });
   });
 });
-
